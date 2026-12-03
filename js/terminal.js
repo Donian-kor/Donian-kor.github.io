@@ -175,7 +175,7 @@ export function initTerminal(ctx) {
         ['whoami', '내 소개', EM], ['Get-History', '커리어 로그', EM],
         ['Get-ChildItem .\\projects', '프로젝트 목록', EM], ['Get-Content .\\projects\\이름', '상세 열기', EM],
         ['music', '음악 플레이어', AM], ['clear', '화면 지우기', AM],
-        ['contact', '게시판', BLUE], ['help', '이 도움말', GRAY],
+        ['contact', '문의 게시판', BLUE], ['help', '이 도움말', GRAY],
       ];
       for (const [c, d, color] of rows) await typeHelpLine(c, d, color, token);
     })();
