@@ -312,14 +312,16 @@
       "id": "otp-vault",
       "name": "otp-vault",
       "category": "web",
-      "description": "GitHub 저장소",
+      "description": "서버 없이 브라우저 안에서 TOTP/HOTP 인증번호를 암호화해 보관하고 생성하는 확장프로그램. Chrome·Edge·Firefox 지원.",
       "tech": [
-        "JavaScript"
+        "JavaScript",
+        "WebExtensions",
+        "Web Crypto API"
       ],
       "language": "JavaScript",
       "github": "https://github.com/Donian-kor/otp-vault",
       "demo": null,
-      "screenshot": null,
+      "screenshot": "assets/images/projects/otp-vault.webp",
       "created_at": "2026-11-23",
       "updated_at": "2026-11-23"
     },
@@ -327,14 +329,16 @@
       "id": "cultivation_web_idle_rpg",
       "name": "Cultivation_web_idle_rpg",
       "category": "web",
-      "description": "GitHub 저장소",
+      "description": "수련으로 영력을 모아 12성에 오르고 경지를 돌파·환생하는 한국어 선협 방치 RPG. 39개 지역과 117종 몬스터, PWA 오프라인 지원.",
       "tech": [
-        "JavaScript"
+        "JavaScript",
+        "PWA",
+        "Web Audio"
       ],
       "language": "JavaScript",
       "github": "https://github.com/Donian-kor/Cultivation_web_idle_rpg",
-      "demo": null,
-      "screenshot": null,
+      "demo": "https://donian-kor.github.io/Cultivation_web_idle_rpg/",
+      "screenshot": "assets/images/projects/Cultivation_web_idle_rpg.webp",
       "created_at": "2026-11-28",
       "updated_at": "2026-11-29"
     }

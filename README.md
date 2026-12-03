@@ -1,6 +1,6 @@
 # Donian 개인 포트폴리오 홈페이지
 
-GitHub Pages 기반 정적 포트폴리오 사이트입니다. 터미널 세션 UX로 오픈소스 프로젝트(16개)를 소개하고, 문의 게시판을 제공합니다.
+GitHub Pages 기반 정적 포트폴리오 사이트입니다. 터미널 세션 UX로 오픈소스 프로젝트(18개)를 소개하고, 문의 게시판을 제공합니다.
 
 - 배포 주소: [https://donian-kor.github.io](https://donian-kor.github.io)
 
