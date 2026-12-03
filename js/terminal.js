@@ -11,14 +11,16 @@ const ALLOWED_VERBS = new Set([
 const SAFE_ARG = /^[\w가-힣.\-\\]{1,80}$/u;
 
 const CAREER = [
+  ['2026.11.28', 'Cultivation_web_idle_rpg 공개', '선협 방치 웹게임'],
+  ['2026.11.23', 'otp-vault 공개', 'OTP 보관 확장프로그램'],
   ['2026.11.19', 'YouTube-Ad-Blocker 공개', '크롬 광고차단 확장프로그램'],
   ['2026.11.12', 'MyAITutor 개발 중', 'AI 튜터 프로젝트'],
   ['2026.11.06', 'pdf_hwp_viewer 공개', 'PDF/HWP 뷰어'],
   ['2026.10.21', 'AI_GoStop 공개', 'AI 고스톱'],
   ['2026.10.20', 'AI_jjangie 공개', 'AI 웹앱'],
   ['2026.09.25', 'gpu-cpu-status-monitor 공개', 'GPU/CPU 모니터링'],
-  ['2026.09.12', 'Novel_Studio_Maker 공개', '소설 제작 보조'],
-  ['2026.06.02', 'split-text-file 공개', '텍스트 분할 도구'],
+  ['2026.09.12', 'Novel_Studio_Maker 공개 아니고, 개발 중', '소설 제작 보조'],
+  ['2026.06.02', 'split-text-file 공개 아니고, 개발 중', '텍스트 분할 도구'],
   ['2026.01.07', 'AI coding 개발 입문', ''],
   ['2007.09.12', '만기제대', ''],
   ['2005.09.13', '육군입대', ''],
