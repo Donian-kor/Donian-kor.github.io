@@ -11,6 +11,7 @@ const ALLOWED_VERBS = new Set([
 const SAFE_ARG = /^[\w가-힣.\-\\]{1,80}$/u;
 
 const CAREER = [
+  ['2026.12.10', 'basalt-ko-patch 공개', 'Basalt 한국어 패치'],
   ['2026.11.28', 'Cultivation_web_idle_rpg 공개', '선협 방치 웹게임'],
   ['2026.11.23', 'otp-vault 공개', 'OTP 보관 확장프로그램'],
   ['2026.11.19', 'YouTube-Ad-Blocker 공개', '크롬 광고차단 확장프로그램'],
@@ -221,7 +222,7 @@ export function initTerminal(ctx) {
       await typeLine('• Android 앱 — MyAITutor: 카메라로 문제 찍어 온디바이스 AI 풀이를 알려주는 학습 앱', 'out-dim', token);
       await typeLine('• 웹 게임 — AI_GoStop(고스톡), AI_jjangie(한국 장기), Cultivation_web_idle_rpg(선협 방치 RPG): 브라우저에서 바로 즐기는 게임', 'out-dim', token);
       await typeLine('• 브라우저 확장 — otp-vault(OTP 보관), www_AD_Blocker(광고 차단): 로컬에서 동작하는 확장프로그램', 'out-dim', token);
-      await typeLine('• PC 도구 — TrayTranslator, karaoke-timing-generator, Geuryeojwo 등 실생활 유틸리티', 'out-dim', token);
+      await typeLine('• PC 도구 — TrayTranslator, karaoke-timing-generator, Geuryeojwo, basalt-ko-patch 등 실생활 유틸리티', 'out-dim', token);
       await typeLine('✓ ' + (ctx.getProjectCount ? ctx.getProjectCount() : 0) + '개의 오픈소스 프로젝트를 공개 중입니다.', 'out-ok', token);
       const a = document.createElement('div');
       a.className = 'out-line mt-1';

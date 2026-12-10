@@ -73,7 +73,7 @@
       "screenshot": "assets/images/projects/pdf_hwp_viewer.webp",
       "forked": false,
       "created_at": "2026-11-06",
-      "updated_at": "2026-11-08"
+      "updated_at": "2026-11-22"
     },
     {
       "id": "karaoke-timing",
@@ -92,7 +92,7 @@
       "screenshot": "assets/images/projects/karaoke-timing-generator.webp",
       "forked": false,
       "created_at": "2026-10-31",
-      "updated_at": "2026-11-17"
+      "updated_at": "2026-11-28"
     },
     {
       "id": "4cut-comic",
@@ -111,7 +111,7 @@
       "screenshot": "assets/images/projects/4cut_LocalComic_Studio.webp",
       "forked": false,
       "created_at": "2026-09-20",
-      "updated_at": "2026-09-25"
+      "updated_at": "2026-12-10"
     },
     {
       "id": "novel-studio",
@@ -218,7 +218,7 @@
       "screenshot": "assets/images/projects/AI_jjangie.webp",
       "forked": false,
       "created_at": "2026-10-20",
-      "updated_at": "2026-10-20"
+      "updated_at": "2026-12-07"
     },
     {
       "id": "gpu-cpu-monitor",
@@ -306,7 +306,7 @@
       "screenshot": "assets/images/projects/www_AD_Blocker.webp",
       "forked": false,
       "created_at": "2026-10-29",
-      "updated_at": "2026-11-21"
+      "updated_at": "2026-12-03"
     },
     {
       "id": "otp-vault",
@@ -323,7 +323,7 @@
       "demo": null,
       "screenshot": "assets/images/projects/otp-vault.webp",
       "created_at": "2026-11-23",
-      "updated_at": "2026-11-23"
+      "updated_at": "2026-12-10"
     },
     {
       "id": "cultivation_web_idle_rpg",
@@ -340,7 +340,22 @@
       "demo": "https://donian-kor.github.io/Cultivation_web_idle_rpg/",
       "screenshot": "assets/images/projects/Cultivation_web_idle_rpg.webp",
       "created_at": "2026-11-28",
-      "updated_at": "2026-11-29"
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "basalt-ko-patch",
+      "name": "basalt-ko-patch",
+      "category": "pc",
+      "description": "Basalt 웹 UI와 엔진 로그를 한국어로 보여주는 패치 (원클릭 배치 파일 포함)",
+      "tech": [
+        "Python"
+      ],
+      "language": "Python",
+      "github": "https://github.com/Donian-kor/basalt-ko-patch",
+      "demo": null,
+      "screenshot": null,
+      "created_at": "2026-12-10",
+      "updated_at": "2026-12-10"
     }
   ]
 }
