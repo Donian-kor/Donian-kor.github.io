@@ -14,7 +14,7 @@ const CAREER = [
   ['2026.12.10', 'basalt-ko-patch 공개', 'Basalt 한국어 패치'],
   ['2026.11.28', 'Cultivation_web_idle_rpg 공개', '선협 방치 웹게임'],
   ['2026.11.23', 'otp-vault 공개', 'OTP 보관 확장프로그램'],
-  ['2026.11.19', 'YouTube-Ad-Blocker 공개', '크롬 광고차단 확장프로그램'],
+  ['2026.11.19', 'www_AD_Blocker 공개', '크롬 광고차단 확장프로그램'],
   ['2026.11.12', 'MyAITutor 개발 중', 'AI 튜터 프로젝트'],
   ['2026.11.06', 'pdf_hwp_viewer 공개', 'PDF/HWP 뷰어'],
   ['2026.10.21', 'AI_GoStop 공개', 'AI 고스톱'],
