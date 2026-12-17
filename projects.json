@@ -373,15 +373,15 @@
       "updated_at": "2026-12-13"
     },
     {
-      "id": "opencode-android-panel",
-      "name": "opencode-android-panel",
+      "id": "opencode-android-mirror",
+      "name": "opencode-android-mirror",
       "category": "web",
       "description": "OpenCode Desktop plugin for Android screen mirroring: view and control a real Android device over adb/scrcpy inside OpenCode",
       "tech": [
         "TypeScript"
       ],
       "language": "TypeScript",
-      "github": "https://github.com/Donian-kor/opencode-android-panel",
+      "github": "https://github.com/Donian-kor/opencode-android-mirror",
       "demo": null,
       "screenshot": null,
       "created_at": "2026-12-16",
