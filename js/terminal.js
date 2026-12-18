@@ -11,6 +11,8 @@ const ALLOWED_VERBS = new Set([
 const SAFE_ARG = /^[\w가-힣.\-\\]{1,80}$/u;
 
 const CAREER = [
+  ['2026.12.16', 'opencode-android-mirror 공개', 'OpenCode 안드로이드 화면 미러링 플러그인'],
+  ['2026.12.13', 'basalt-gui 공개', 'Basalt LLM 설정 GUI (PySide6)'],
   ['2026.12.10', 'basalt-ko-patch 공개', 'Basalt 한국어 패치'],
   ['2026.11.28', 'Cultivation_web_idle_rpg 공개', '선협 방치 웹게임'],
   ['2026.11.23', 'otp-vault 공개', 'OTP 보관 확장프로그램'],
