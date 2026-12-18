@@ -221,10 +221,11 @@ export function initTerminal(ctx) {
     if (verb === 'whoami') {
       if (arg) { await deny('이 명령은 인자를 받지 않습니다.', token); return; }
       await typeLine('1998년 Visual Basic으로 코딩을 시작해, 지금은 AI 코딩과 AI 음악 도구 제작을 집중합니다.', 'out-dim', token);
-      await typeLine('• Android 앱 — MyAITutor: 카메라로 문제 찍어 온디바이스 AI 풀이를 알려주는 학습 앱', 'out-dim', token);
-      await typeLine('• 웹 게임 — AI_GoStop(고스톡), AI_jjangie(한국 장기), Cultivation_web_idle_rpg(선협 방치 RPG): 브라우저에서 바로 즐기는 게임', 'out-dim', token);
+      await typeLine('• 최신 AI 도구 — opencode-android-mirror(OpenCode에서 안드로이드 기기 화면 미러링·제어), basalt-gui(Basalt LLM 설정 GUI), basalt-ko-patch(Basalt 한국어 패치)', 'out-dim', token);
+      await typeLine('• Android 앱 — MyAITutor(문제 찍으면 온디바이스 AI 풀이), Galaxy_Battery(배터리 건강도 진단), pdf_hwp_viewer(PDF/HWP 통합 뷰어)', 'out-dim', token);
+      await typeLine('• 웹 게임 — Cultivation_web_idle_rpg(선협 방치 RPG), AI_GoStop(고스톱), AI_jjangie(한국 장기): 브라우저에서 바로 즐기는 게임', 'out-dim', token);
       await typeLine('• 브라우저 확장 — otp-vault(OTP 보관), www_AD_Blocker(광고 차단): 로컬에서 동작하는 확장프로그램', 'out-dim', token);
-      await typeLine('• PC 도구 — TrayTranslator, karaoke-timing-generator, Geuryeojwo, basalt-ko-patch 등 실생활 유틸리티', 'out-dim', token);
+      await typeLine('• PC 도구 — video-duplicate-remover(중복 영상 자동 정리), TrayTranslator(드래그 즉시 번역), karaoke-timing-generator, Geuryeojwo 등 실생활 유틸리티', 'out-dim', token);
       await typeLine('✓ ' + (ctx.getProjectCount ? ctx.getProjectCount() : 0) + '개의 오픈소스 프로젝트를 공개 중입니다.', 'out-ok', token);
       const a = document.createElement('div');
       a.className = 'out-line mt-1';
